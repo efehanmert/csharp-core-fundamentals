@@ -28,7 +28,7 @@ Each module inside this solution focuses on a specific software engineering conc
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/efehanmert/csharp-core-fundamentals.git](https://github.com/efehanmert/csharp-core-fundamentals.git)
+   git clone https://github.com/efehanmert/csharp-core-fundamentals.git
    ```
 2. Open `CSharpEgitimMurat.sln` in **Visual Studio**.
 3. Right-click any project folder in **Solution Explorer** and select **Set as Startup Project**.
